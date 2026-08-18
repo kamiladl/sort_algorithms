@@ -1,65 +1,23 @@
-# Задача: Bubble Sort
+# Sort Algorithms
 
-Напиши функцію `bubble_sort(numbers)`, яка сортує список цілих чисел
-**за зростанням** за допомогою алгоритму **Bubble Sort**.
+A small Python project for learning and testing common sorting algorithms.
 
-## Вимоги
+## Included
+- `bubble_sort(numbers)`: sorts a list of integers in ascending order using Bubble Sort.
+- `selection_sort(numbers)`: sorts a list of integers using Selection Sort.
 
--   Не використовуй `sorted()` або `.sort()`.
--   Використовуй лише цикли, умови та обмін елементів місцями.
--   Функція повинна **повертати** відсортований список.
+## Example
+```python
+from main import bubble_sort, selection_sort
 
-## Приклад
-
-``` python
 numbers = [5, 2, 9, 1, 5, 6]
-
-result = bubble_sort(numbers)
-
-print(result)
+print(bubble_sort(numbers))
+print(selection_sort(numbers))
 ```
 
-Очікуваний результат:
-
-``` python
-[1, 2, 5, 5, 6, 9]
+## Run
+```bash
+python main.py
 ```
 
-## Підказка (без спойлерів)
-
--   Порівнюй кожну пару сусідніх елементів.
--   Якщо вони стоять у неправильному порядку, поміняй їх місцями.
--   Після одного повного проходу найбільший елемент має опинитися в
-    кінці списку.
--   Повторюй проходи, доки весь список не стане відсортованим.
-
-## Для перевірки
-
-``` python
-[4, 3, 2, 1]
-```
-
-``` python
-[1, 2, 3, 4]
-```
-
-``` python
-[7]
-```
-
-``` python
-[]
-```
-
-``` python
-[5, 5, 5, 5]
-```
-
-``` python
-[10, -3, 7, 0, -1]
-```
-
-## Додаткове завдання (⭐)
-
-Зроби так, щоб алгоритм завершувався раніше, якщо під час чергового
-проходу не відбулося жодного обміну.
+This project is intended for educational use and demonstrates basic algorithm behavior in Python.
